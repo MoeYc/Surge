@@ -1,14 +1,14 @@
 #########################################
 # Sukka's Ruleset - Speedtest Domains
-# Last Updated: 2026-11-27T10:42:24.330Z
-# Size: 1729
+# Last Updated: 2026-11-30T16:57:07.210Z
+# Size: 1738
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
 #
 # This file contains common speedtest endpoints.
 #
-# $content-hash-v1$:TUaQL9r2p-O-OiR1t0nyXMyq6jE-tUEa5ojiq2OGtTg$
+# $content-hash-v1$:bpAHoSjd_UeFh55n-YUhcb4_MSNoTlqH57W58k4sDDE$
 #########################################
 7h15.ru1353t.1s.m4d3.by.5ukk4w.skk.moe
 +.fast.com
@@ -65,7 +65,6 @@ ns2.peer.net.in
 ookla.idnet.net
 +.ooklaserver.net
 serv.qwistel.in
-sp1.gleamnet.in
 sp1.jump.net.uk
 sp2.fibreair.in
 sp3.novaconn.it
@@ -108,6 +107,7 @@ st3.rocketway.it
 iperf.gakijken.nl
 kami.smartone.com
 mirror.nforce.com
+mns.i-systems.com
 ns1.anlnetwork.in
 ookla-ams.avur.no
 ookla.intracex.de
@@ -124,7 +124,6 @@ spdtst.xenyth.net
 speed.g.ml-net.at
 speed.laurensk.nl
 speed.lordnet.net
-speed.megasyy.com
 speed.x-idleb.com
 speed1.e-caps.net
 speed10.aitspl.in
@@ -150,6 +149,7 @@ speedtest.vdns.it
 speedtest.vyme.fr
 speedtest.wime.it
 speedtest1.sox.rs
+sqaookla.ddns.net
 stajax.rogers.com
 test.royalgirl.de
 test1.telitel.net
@@ -174,6 +174,7 @@ ookla.delhitel.net
 ookla.devitalia.it
 +.ookla.enventis.net
 ookla.kues-data.de
+ookla.speedking.in
 ookla2.mbspeed.net
 sp.hipernet.com.tr
 sp1.biocablesur.cl
@@ -310,7 +311,6 @@ stguelph.rogers.com
 stlondon.rogers.com
 stmilton.rogers.com
 stoshawa.rogers.com
-test.accesso.net.br
 test.mycloudvps.net
 test1.velocable.com
 va-speed.magna5.com
@@ -399,7 +399,6 @@ speedtest.unidata.it
 speedtest.vpsfree.es
 +.speedtest.warian.net
 speedtest.westpa.net
-speedtest.wsp.net.br
 speedtest1.avatel.es
 speedtest1.innsys.ca
 speedtest1.xbase.com
@@ -425,6 +424,7 @@ srv-st08.arcolink.it
 st0.dal.tularosa.net
 st2.mtplbroadband.in
 st2.wificanarias.com
+st3.surajnetwork.com
 st3.wificanarias.com
 stajax.netcrawler.ca
 sttoronto.rogers.com
@@ -500,6 +500,7 @@ speedtest.nexicom.net
 speedtest.philasd.org
 speedtest.por-aire.es
 speedtest.procloud.ru
+speedtest.reticule.in
 speedtest.rfchost.net
 +.speedtest.shentel.net
 speedtest.slbcloud.fr
@@ -578,6 +579,7 @@ speedtest-1.keyubu.com
 speedtest-ams.retn.net
 speedtest-hkg.retn.net
 speedtest-mi.flynet.it
+speedtest-mum.froze.in
 speedtest-nl.vdsina.ru
 speedtest-pd.flynet.it
 speedtest-sdt.cosys.cc
@@ -612,7 +614,6 @@ speedtest.frantic.link
 speedtest.hh.addix.net
 speedtest.homestube.de
 speedtest.hostgrap.com
-speedtest.hynetwifi.it
 speedtest.imais.com.br
 speedtest.intersaar.de
 speedtest.ipvolume.net
@@ -697,7 +698,6 @@ ookla.fibraleste.com.br
 ookla.pgservicos.net.br
 perf-01.ixn.as42689.net
 seednet-hc1.seed.net.tw
-seednet-tc1.seed.net.tw
 seednet-tn1.seed.net.tw
 seednet-tp1.seed.net.tw
 seednet-ty1.seed.net.tw
@@ -721,6 +721,7 @@ speedsin.phoenixnap.com
 speedtest-bne.vocus.net
 speedtest-intl.xl.co.id
 speedtest-mel.vocus.net
+speedtest-pd.wifiweb.it
 speedtest-sa.magenta.at
 speedtest-syd.vocus.net
 speedtest-vi.wifiweb.it
@@ -734,6 +735,7 @@ speedtest.chd.gispl.net
 +.speedtest.clouvider.net
 +.speedtest.comnet.com.tr
 speedtest.echonet.co.in
+speedtest.ecmnet.com.br
 +.speedtest.exetel.com.au
 speedtest.fastel.net.in
 speedtest.fiberlync.net
@@ -746,6 +748,7 @@ speedtest.inforr.com.br
 speedtest.jbarbieri.net
 speedtest.jetair.net.in
 speedtest.jprdigital.in
+speedtest.linknetbv.com
 speedtest.lucas.company
 speedtest.matrixdata.nl
 speedtest.mel.mhn.cloud
@@ -812,6 +815,7 @@ teste.mwhtelecom.com.br
 teste.reatelecom.com.br
 topnet.brsserver.com.br
 vaspeedtest.rackdog.com
+velocidade.4wnet.com.br
 velocidade.hrcfiber.com
 yyz-speedtest.xplore.ca
 dallas.outboundrix.cloud
@@ -953,6 +957,7 @@ speedtest.getwireless.net
 speedtest.hk.aixxycode.id
 speedtest.jetspeed.com.br
 speedtest.kapteyan.com.tr
+speedtest.kdatacenter.com
 speedtest.lax.gigenet.com
 speedtest.linkamos.com.br
 speedtest.massivemesh.com
@@ -965,6 +970,7 @@ speedtest.packetworks.net
 speedtest.pcibroadband.in
 speedtest.puraknet.com.br
 speedtest.rajeshcable.com
+speedtest.respawnhost.com
 speedtest.rtm.t-mobile.nl
 speedtest.sesfiber.com.br
 speedtest.sg.aixxycode.id
@@ -990,10 +996,12 @@ speedtest2.plusnet.com.tr
 speedtest2.power-speed.at
 speedtest2.sistelfibra.es
 speedtest21.hotspot.koeln
+speedtest4.ekowebtech.net
 speedtest4.fivenetwork.in
 speedtestbir.airjaldi.net
 speedtestchi.cytranet.net
 speedtestdelhi.actcorp.in
+speedteste.netfast.com.br
 speedtestookla.itgate.net
 speedtestus.pvdatanet.com
 speedy-ookla.cablelink.at
@@ -1116,6 +1124,8 @@ st.racsanntechnologies.com
 stdel.tatatelebusiness.com
 stmum.tatatelebusiness.com
 testdebitpublic.vialis.net
+teste.suprainternet.com.br
+teste.tstelecomltda.com.br
 testvelocidadbar.orange.es
 testvelocidadbil.orange.es
 testvelocidadmad.orange.es
@@ -1133,7 +1143,6 @@ de-fra2-lg1.level66.network
 drtvpdspeedtestb.voiped.com
 ewr-csq2-ookla-1.99.network
 h1-speedtest-ba.htelecom.es
-ihgtelecom.brsserver.com.br
 ipl3pt.syd.ops.aspac.uu.net
 lmb1-ookla.perf.fastedge.it
 mars-speedtest.guzel.net.tr
@@ -1184,6 +1193,7 @@ speedtest.sg.fdcservers.net
 speedtest.unitelecom.net.br
 speedtest.usc-dfw1.pllx.net
 speedtest.vanberkelgroep.nl
+speedtest.wiprabroadband.in
 speedtest001.dnainfotel.com
 speedtest01.ber.server.camp
 speedtest02a.web.zen.net.uk
@@ -1200,11 +1210,13 @@ stmiltonwireless.rogers.com
 stmississauga.netcrawler.ca
 stoshawawireless.rogers.com
 stscarborough.netcrawler.ca
+teste.freedomnetwork.net.br
 teste.newsolutionnet.com.br
 teste.wnettecnologia.com.br
 testvelocidad.tvcehegin.com
 velocimetro-spt.akto.com.br
 velocity.softtelecom.net.br
+ams.speedtest.rustbanned.net
 chi-speedtest.northstate.net
 dal-speedtest.transtelco.net
 de-bln2-ookla-01.wemacom.net
@@ -1215,7 +1227,6 @@ gd-speedtest.homeplus.net.tw
 gh-speedtest.homeplus.net.tw
 hk-bgp-speedtest.nearoute.io
 iad-eqx10-ookla-1.99.network
-imrteixeira.brsserver.com.br
 kl-speedtest.homeplus.net.tw
 ks-speedtest.homeplus.net.tw
 lhr.speedtest.rustbanned.net
@@ -1263,6 +1274,7 @@ speedtest.hkg.fdcservers.net
 speedtest.hnd.fdcservers.net
 speedtest.iad.fdcservers.net
 speedtest.impactusnet.net.br
+speedtest.internetarribes.es
 speedtest.internetbolaget.nu
 speedtest.internetsubway.com
 speedtest.la2.gigabitnow.com
@@ -1313,6 +1325,7 @@ tn-speedtest.homeplus.net.tw
 tp-speedtest.homeplus.net.tw
 ty-bgp-speedtest.nearoute.io
 ty-speedtest.homeplus.net.tw
+velocidade.csrnetwork.com.br
 velocidade.danieltechpro.com
 velocidade.milaninnet.com.br
 velocimetro.wspeednet.com.br
@@ -1353,6 +1366,7 @@ speedtest-ntt-fra.as20011.net
 speedtest-obd.redeconecta.com
 speedtest-tac1.gigabitnow.com
 speedtest-valdagno.wifiweb.it
+speedtest.10gtelecomindia.com
 speedtest.ams0.nl.as61049.net
 speedtest.ams1.hivelocity.net
 speedtest.artofautomation.net
@@ -1447,7 +1461,6 @@ speedtest-lil.one-elephant.org
 speedtest-tls.one-elephant.org
 speedtest.absenterprises.co.in
 speedtest.accessoninternet.com
-speedtest.amazontelecom.com.br
 speedtest.atl1.jmfnetworks.net
 speedtest.belmontcountygig.com
 speedtest.bigventuresmedia.com
@@ -1469,7 +1482,6 @@ speedtest.mum.vodafoneidea.com
 speedtest.nikhef.qonnected.net
 speedtest.pnb.vodafoneidea.com
 speedtest.pronetsuaconexao.com
-speedtest.redevisualnet.com.br
 speedtest.sarnettelekom.net.tr
 speedtest.sc1.loopinternet.com
 speedtest.serversistemleri.com
@@ -1486,7 +1498,6 @@ speedtestmh.airtelbroadband.in
 speedtestmiami.telecablecr.com
 speedtestmulticraft.multifi.in
 speedtestsgc.csmtelecom.net.br
-speedtestvlc.zafirotelecom.com
 st-adana-1.turksatkablo.com.tr
 st-bursa-1.turksatkablo.com.tr
 st-izmir-1.turksatkablo.com.tr
@@ -1530,10 +1541,10 @@ speedtest-server-nyc.starry.com
 speedtest-zl-1.zoominternet.net
 speedtest.americatelecom.net.br
 speedtest.conectstelecom.com.br
+speedtest.g5nortetelecom.com.br
 speedtest.japanettelecom.com.br
 speedtest.pinguimtelecom.net.br
 speedtest.speednetmacapa.com.br
-speedtest01.mel1.spintel.net.au
 speedtest03.bluestreamfiber.net
 speedtest1.ewr.nj.us.planet.net
 speedtest1.sma.nj.us.planet.net
@@ -1544,7 +1555,6 @@ speedtestbti.angelbroadband.com
 speedtestfdk.angelbroadband.com
 speedtestfzk.angelbroadband.com
 speedtestjbd.angelbroadband.com
-speedtestmacapa.webflash.net.br
 speedtestsrs.angelbroadband.com
 speedtestss2.angelbroadband.com
 st-ankara-1.turksatkablo.com.tr
@@ -1556,7 +1566,6 @@ st-samsun-1.turksatkablo.com.tr
 stgeorgetownwireless.rogers.com
 stleamingtonwireless.rogers.com
 stosat-plfi-08p.sys.comcast.net
-velocidade.idnetttelecom.com.br
 adn1speedtest.turktelekom.com.tr
 altoonaspeedtest.crowsnestbb.net
 ant1speedtest.turktelekom.com.tr
@@ -1587,7 +1596,6 @@ speedtest-mel-dn1.empower.net.au
 speedtest-syd-dn1.empower.net.au
 speedtest-sydney.optusnet.com.au
 speedtest.cerberusnetworks.co.uk
-speedtest.conectaamazonia.com.br
 speedtest.gravelines.valtrix.org
 speedtest.skylink-data-center.nl
 speedtest.webfibertelecom.com.br
@@ -1599,7 +1607,6 @@ speedtest2.lightningfibre.net.uk
 speedtestdel.tataplayfiber.co.in
 speedtestgrancanaria.vodafone.es
 speedtestmoga.angelbroadband.com
-speedtestmoh1.airtelbroadband.in
 speedtestmum.tataplayfiber.co.in
 st-denizli-1.turksatkablo.com.tr
 st-erzurum-1.turksatkablo.com.tr
@@ -1622,7 +1629,6 @@ mumbaispeedtest.pioneeronline.com
 ookla-london3.tropicalhosting.net
 poitiers3.d2m.c2d.liveservices.fr
 rcmt-speedtest-02.brightspeed.com
-reikonteste.reikoninternet.com.br
 speedtest-atlanta.ripplefiber.com
 speedtest-chicago.ripplefiber.com
 speedtest-geelong.optusnet.com.au
@@ -1708,6 +1714,7 @@ sfosj0096speedtestserver02.wiline.com
 speedtest-eastburwood.optusnet.com.au
 speedtest-sydney.macquarietelecom.com
 speedtest.fiberlinksolutionsltd.co.ke
+speedtest.mumbai.charotarbroadband.in
 speedtest1.ric1.va.hostedbackbone.net
 los-angeles-speedtest.reliablesite.net
 speedtest-tesa.coelhotecnologia.com.br
@@ -1724,6 +1731,7 @@ speedtest.frankfurt-am-main.valtrix.org
 speedtest120.dal1.tx.hostedbackbone.net
 syrny-speedtest-ookla-02.st.charter.com
 lsanca-speedtest-ookla-02.st.charter.com
+speedtest-adl.sa.au.hostuniversal.com.au
 speedtest-buffalo.greenlightnetworks.com
 speedtest-limestonecoast.optusnet.com.au
 speedtest-melbourne.macquarietelecom.com
@@ -1732,6 +1740,7 @@ st-zonguldakeregli-1.turksatkablo.com.tr
 speedtest-mel.vic.au.hostuniversal.com.au
 speedtest-syd.nsw.au.hostuniversal.com.au
 chich0003ooklaspeedtestserver01.wiline.com
+ookla.speedtest.freethought-internet.co.uk
 speedtest-baltimore.greenlightnetworks.com
 speedtest-bethlehem.greenlightnetworks.com
 speedtest-rochester.greenlightnetworks.com
