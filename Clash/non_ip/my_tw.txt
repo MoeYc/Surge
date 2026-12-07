@@ -1,6 +1,6 @@
 #########################################
 # Sukka's Ruleset - TW
-# Last Updated: 2026-11-30T16:57:07.416Z
+# Last Updated: 2026-12-07T17:02:31.477Z
 # Size: 13
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe

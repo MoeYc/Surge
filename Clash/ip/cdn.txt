@@ -1,6 +1,6 @@
 #########################################
 # Sukka's Ruleset - CDN
-# Last Updated: 2026-11-30T16:57:07.386Z
+# Last Updated: 2026-12-07T17:02:31.440Z
 # Size: 4
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
