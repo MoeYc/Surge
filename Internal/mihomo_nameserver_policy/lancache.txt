@@ -1,6 +1,6 @@
 #########################################
 # Sukka's Ruleset - Local DNS Mapping for Mihomo NameServer Policy (lancache)
-# Last Updated: 2026-12-07T17:02:32.343Z
+# Last Updated: 2026-12-14T22:42:59.063Z
 # Size: 133
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
